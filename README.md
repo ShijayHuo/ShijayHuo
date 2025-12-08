@@ -15,9 +15,6 @@ My name is Huo Shijie, you can call me ajie
 ![RxJS](https://img.shields.io/badge/-RxJs-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 ![AWS](https://img.shields.io/badge/aws-cloud-FF9900?logo=amazon-aws&style=for-the-badge&logoColor=white&labelColor=orange)
 
-## Action
-[![aaaaaajie's github stats](https://github-readme-stats.vercel.app/api?username=aaaaaajie&show_icons=true&hide=stars)](https://camo.githubusercontent.com/94c36fa17551143310e5979487a50cf9a194679e/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365726e616d653d6161616161616a69652673686f775f69636f6e733d74727565)
-
 ## About me:
 [Blog](https://aaaaaajie.github.io/about/)
 
