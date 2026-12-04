@@ -1,20 +1,24 @@
-## Hi there 👋
+[<img src="./assets/intro.gif" alt="👋 Hi there! I'm (Shijay Huo|Ajie|https://a-jie.org)" title="👋 Hi there! I'm (Shijay Huo|Ajie|https://a-jie.org)"/>](https://a-jie.org/)
 
-My name is Huo Shijie, you can call me ajie
+## :book: 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
+- 👋 𝙷𝚒 𝚎𝚟𝚎𝚛𝚢𝚘𝚗𝚎, 𝙸'𝚖 𝚂𝚑𝚒𝚓𝚊𝚢 𝙷𝚞𝚘, 𝚢𝚘𝚞 𝚌𝚊𝚗 𝚊𝚕𝚜𝚘 𝚌𝚊𝚕𝚕 𝚖𝚎 𝙰𝚓𝚒𝚎.
+- 🧑‍💻 𝙰 𝟿-𝚢𝚎𝚊𝚛 𝚍𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛, 𝙸'𝚟𝚎 𝚋𝚎𝚎𝚗 𝚎𝚡𝚙𝚕𝚘𝚛𝚒𝚗𝚐 𝙰𝙸 𝚏𝚘𝚛 𝚝𝚑𝚎 𝚙𝚊𝚜𝚝 𝚝𝚠𝚘 𝚢𝚎𝚊𝚛𝚜.
 
-## Things i code with
+## :coffee: 𝙲𝚘𝚖𝚎 𝚜𝚒𝚝 𝚠𝚒𝚝𝚑 𝚖𝚎
+- 🌐 [𝚆𝚎𝚋𝚜𝚒𝚝𝚎](https://a-jie.org/)
+- ✍️ [𝙰𝚓𝚒𝚎'𝚜 思源地](https://shijayhuo.github.io/)
+- 💬 [𝙲𝚊𝚕𝚕 𝙰𝚓𝚒𝚎](https://shijayhuo.github.io/ask/)
 
-![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-ea2845?style=for-the-badge&logo=nestjs&logoColor=white)
-![Mysql](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-brightgreen?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-red?style=for-the-badge&logo=redis&logoColor=white)
-![postgresql](https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-E0234E?style=for-the-badge&logo=Angular&logoColor=white)
-![RxJS](https://img.shields.io/badge/-RxJs-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-![AWS](https://img.shields.io/badge/aws-cloud-FF9900?logo=amazon-aws&style=for-the-badge&logoColor=white&labelColor=orange)
+## :gear: 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔
 
-## About me:
-[Blog](https://aaaaaajie.github.io/about/)
+[![Tech Stack](https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,react,nextjs,py,postgres,mongodb,redis,docker,k8s,aws,jenkins,prisma)](https://skillicons.dev)
 
+## :chart_with_upwards_trend: 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-snake-contrib/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="./profile-snake-contrib/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
